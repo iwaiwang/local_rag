@@ -1,0 +1,1 @@
+{"chunk_size": 500, "chunk_overlap": 50, "collection_name": "contracts", "embedding_provider": "sentence_transformers", "embedding_model": "./models/BAAI--bge-m3", "db_path": "./contract_db", "max_file_size": 10485760, "similarity_threshold": 0.7}

@@ -1,0 +1,18 @@
+{
+  "chunk_size": 500,
+  "chunk_overlap": 50,
+  "collection_name": "contracts",
+  "embedding_provider": "sentence_transformers",
+  "embedding_model": "./models/BAAI--bge-m3",
+  "db_path": "./contract_db",
+  "max_file_size": 10485760,
+  "similarity_threshold": 0.35,
+  "retrieval_mode": "ffv",
+  "ffv_vector_weight": 0.65,
+  "ffv_keyword_weight": 0.35,
+  "ffv_keyword_candidates": 100,
+  "ffv_enable_rerank": true,
+  "ffv_reranker_model": "./models/BAAI--bge-reranker-v2-m3",
+  "ffv_rerank_candidates": 30,
+  "ffv_rerank_weight": 0.7
+}
